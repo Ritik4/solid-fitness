@@ -8,7 +8,7 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Gym Admin Portal",
+  title: "Solid Fitness Hub Elite",
   description: "Manage gym members and subscriptions",
   generator: "v0.app",
   icons: {
